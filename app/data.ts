@@ -1,0 +1,15 @@
+export const business = {
+  name: "Transformers Gym & Fitness Centre",
+  shortName: "Transformers Gym",
+  tagline: "Transform your body. Transform your life.",
+  city: "Johar Town",
+  cityLong: "Phase 2, Johar Town, Lahore",
+  address: "No. 78, R1 Block, besides Askari Bank, Main Blvd, Phase 2 Johar Town, Lahore",
+  phone: "0333 8470700",
+  phoneIntl: "923338470700",
+  rating: 4.4,
+  reviewCount: 116,
+  placeId: "ChIJ3XGuR3sBGTkRMS_Rm4_Go1A",
+  hoursSummary: "Mon–Sun • 5:00 AM – 12:00 AM",
+  googleMapsQuery: "Transformers Gym Fitness Centre Johar Town Lahore",
+};
